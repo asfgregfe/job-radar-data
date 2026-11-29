@@ -1,22 +1,8 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "saramin_new": [],
  "saramin_active_count": 0,
- "ats_new": [
-  {
-   "id": "gh:alphasights:7779679",
-   "ats": "greenhouse",
-   "company": "AlphaSights",
-   "title": "Summer Associate, Client Service, Japanese Speaker, 2027",
-   "location": "Tokyo",
-   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7779679",
-   "updated": "2026-11-27",
-   "content": "p strong Program Dates: June 14 to August 6, 2027 (8 weeks) nbsp; /strong /p p span style= text-decoration: underline; This is a 2027 summer internship program for students graduating in 2028. /span /p p nbsp; /p p Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you seek to have immediate personal impact? If so, our Summer Associate program is the right choice for you. /p p nbsp; /p p strong About AlphaSights /strong /p p We bring together some of the most ambitious people from around the globe to work with the leading investment funds, strategy consultancies and Fortune 500 companies. Together, we help our clients access expert knowledge, elevate their decision-making and drive progress by connecting them with niche experts across the world. /p p Founded in 2008, our journey has been nothing short of extraordinary. With 2,000+ professionals in nine cities worldwide, we’ve earned our place as a leader in our market through our client service excellence, and integrating our proprietary technology to stay ahead of the curve. Our relentless pursuit of excellence means we only hire the best and brightest graduates to help us reach new heights. /p p nbsp; /p p strong Consider the Summer Associate program if: /strong /p ul li You thrive in a fast-paced, results-oriented environment. /li li You possess a client-first mindset. /li li You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines. /li li You are gritty, resilient and ready to roll up your sleeves to make things happen. /li li You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output. /li /ul p nbsp; /p p strong A day in the life of a Summer Associate /strong /p p As a Summer Associate in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. Throughout your workday, you’ll work on multiple projects from investors, strategists and dealmakers at top-tier client organizations seeking expert insights to inform their decision-making. This is a communications-intense frontline role requiring you to multitask across parallel workstreams. /p p nbsp; /p p strong Your responsibilities will include: /strong /p ul li Owning strong end-to-end client-expert communications /strong , spending a significant part of your day on the phone screening and negotiating with relevant experts to position the best possible matches for your clients’ requests. /li li Leveraging strong AI-powered sourcing tools /strong to map complex industry value chains and identify and engage with relevant experts. /li li Understanding the strong project and market context /strong and the legal and regulatory environment in which your clients and experts operate. /li /ul p nbsp; /p p Ensuring success for our Summer Associates means: /p ul li Giving you an introduction to the business world without being pig",
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
-   "is_new": true
-  }
- ],
+ "ats_new": [],
  "companies": {
   "대한항공": {
    "dart": {
@@ -71,11 +57,11 @@
       "평균근속_년": 16.5
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "대한항공(주)",
-    "seq": "4141087",
+    "seq": "3551586",
     "addr": "서울특별시 강서구 하늘길",
     "members": 18057,
     "notice_amt": 10341860280,
@@ -86,7 +72,7 @@
     "est_annual_krw": 72345364,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "진에어": {
@@ -114,22 +100,22 @@
       "평균근속_년": 6.52
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "(주)진에어",
-    "seq": "4812564",
+    "seq": "6615268",
     "addr": "서울특별시 강서구 마곡중앙로",
-    "members": 2244,
-    "notice_amt": 956335040,
-    "dataCrtYm": "202606",
-    "candidates": 167,
+    "members": 2266,
+    "notice_amt": 1056459060,
+    "dataCrtYm": "202610",
+    "candidates": 166,
     "match": "정확",
-    "est_monthly_krw": 4486044,
-    "est_annual_krw": 53832538,
+    "est_monthly_krw": 4907600,
+    "est_annual_krw": 58891200,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "제주항공": {
@@ -157,22 +143,22 @@
       "평균근속_년": 7.5
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "(주)제주항공",
-    "seq": "2416575",
+    "seq": "2420364",
     "addr": "제주특별자치도 제주시 도령로",
-    "members": 2772,
-    "notice_amt": 1181933080,
-    "dataCrtYm": "202602",
-    "candidates": 52,
+    "members": 2756,
+    "notice_amt": 1171849440,
+    "dataCrtYm": "202603",
+    "candidates": 53,
     "match": "정확",
-    "est_monthly_krw": 4488239,
-    "est_annual_krw": 53858878,
+    "est_monthly_krw": 4475782,
+    "est_annual_krw": 53709393,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "CJ대한통운": {
@@ -200,7 +186,7 @@
       "평균근속_년": 7.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "CJ대한통운 사하대리점",
@@ -312,22 +298,22 @@
       "평균근속_년": 9.5
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "(주)한진",
-    "seq": "6585930",
+    "seq": "6584618",
     "addr": "대구광역시 수성구 알파시티1로4길",
-    "members": 37,
-    "notice_amt": 16203800,
-    "dataCrtYm": "202609",
+    "members": 39,
+    "notice_amt": 17815860,
+    "dataCrtYm": "202610",
     "candidates": 300,
     "match": "정확",
-    "est_monthly_krw": 4609900,
-    "est_annual_krw": 55318805,
+    "est_monthly_krw": 4808599,
+    "est_annual_krw": 57703190,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "현대글로비스": {
@@ -411,22 +397,22 @@
       "평균근속_년": 7.15
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "현대글로비스(주)",
-    "seq": "6514587",
+    "seq": "5925086",
     "addr": "서울특별시 성동구 왕십리로",
     "members": 2365,
     "notice_amt": 1304804980,
     "dataCrtYm": "202609",
-    "candidates": 71,
+    "candidates": 63,
     "match": "정확",
     "est_monthly_krw": 5807521,
     "est_annual_krw": 69690262,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "한솔로지스틱스": {
@@ -454,22 +440,22 @@
       "평균근속_년": 0.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "한솔로지스틱스",
-    "seq": "6506441",
+    "seq": "6505356",
     "addr": "서울특별시 중구 을지로",
-    "members": 272,
-    "notice_amt": 120223280,
-    "dataCrtYm": "202609",
+    "members": 275,
+    "notice_amt": 121374300,
+    "dataCrtYm": "202610",
     "candidates": 24,
     "match": "정확",
-    "est_monthly_krw": 4652603,
-    "est_annual_krw": 55831244,
+    "est_monthly_krw": 4645906,
+    "est_annual_krw": 55750874,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "한솔제지": {
@@ -497,11 +483,11 @@
       "평균근속_년": 9.8
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "한솔제지（주）",
-    "seq": "3780124",
+    "seq": "3190623",
     "addr": "서울특별시 중구 을지로",
     "members": 1664,
     "notice_amt": 866509760,
@@ -512,7 +498,7 @@
     "est_annual_krw": 65777562,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "동원산업": {
@@ -582,22 +568,22 @@
       "평균근속_년": 6.52
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "동원산업(주)",
-    "seq": "6509121",
-    "addr": "서울특별시 서초구 마방로",
-    "members": 407,
-    "notice_amt": 186542980,
-    "dataCrtYm": "202609",
-    "candidates": 196,
+    "seq": "6632198",
+    "addr": "경기도 안산시 단원구 범지기로141번길",
+    "members": 70,
+    "notice_amt": 21376560,
+    "dataCrtYm": "202610",
+    "candidates": 200,
     "match": "정확",
-    "est_monthly_krw": 4824595,
-    "est_annual_krw": 57895144,
+    "est_monthly_krw": 3214520,
+    "est_annual_krw": 38574243,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "기아": {
@@ -625,22 +611,22 @@
       "평균근속_년": 14.5
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "기아굿모닝의원",
-    "seq": "6909341",
+    "seq": "6906649",
     "addr": "경기도 화성시 만세구 우정읍 기아자동차로",
-    "members": 29,
-    "notice_amt": 10280580,
-    "dataCrtYm": "202609",
+    "members": 28,
+    "notice_amt": 9654540,
+    "dataCrtYm": "202610",
     "candidates": 300,
     "match": "접두",
-    "est_monthly_krw": 3731607,
-    "est_annual_krw": 44779295,
+    "est_monthly_krw": 3629526,
+    "est_annual_krw": 43554315,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "현대자동차": {
@@ -668,22 +654,22 @@
       "평균근속_년": 11.3
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "현대자동차(주)",
-    "seq": "6508231",
+    "seq": "6507140",
     "addr": "서울특별시 서초구 헌릉로",
-    "members": 66776,
-    "notice_amt": 40151940900,
-    "dataCrtYm": "202609",
+    "members": 65820,
+    "notice_amt": 39510034680,
+    "dataCrtYm": "202610",
     "candidates": 300,
     "match": "정확",
-    "est_monthly_krw": 6329399,
-    "est_annual_krw": 75952799,
+    "est_monthly_krw": 6318673,
+    "est_annual_krw": 75824084,
     "ceiling_hit": true,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음 (상한 근접 → 과소 추정 확실)",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "LG유플러스": {
@@ -711,7 +697,7 @@
       "평균근속_년": 9.8
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "지원에너지 주식회사/일용/LG유플러스 파주센터 지중관로 및 C주차장 태양광설비 공사",
@@ -753,22 +739,22 @@
       "평균근속_년": 6.9
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "한국타이어앤테크놀로지(주)",
-    "seq": "2566551",
+    "seq": "4283714",
     "addr": "경기도 성남시 분당구 판교로",
-    "members": 2507,
-    "notice_amt": 1390694120,
-    "dataCrtYm": "202602",
-    "candidates": 63,
+    "members": 2506,
+    "notice_amt": 1392805020,
+    "dataCrtYm": "202606",
+    "candidates": 65,
     "match": "정확",
-    "est_monthly_krw": 5839204,
-    "est_annual_krw": 70070453,
+    "est_monthly_krw": 5850401,
+    "est_annual_krw": 70204814,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "한국앤컴퍼니": {
@@ -810,22 +796,22 @@
       "평균근속_년": 6.5
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "한국앤컴퍼니(주)",
-    "seq": "6891142",
+    "seq": "6887695",
     "addr": "경기도 성남시 분당구 판교로",
     "members": 740,
-    "notice_amt": 440232680,
-    "dataCrtYm": "202609",
-    "candidates": 40,
+    "notice_amt": 439986640,
+    "dataCrtYm": "202610",
+    "candidates": 41,
     "match": "정확",
-    "est_monthly_krw": 6262200,
-    "est_annual_krw": 75146403,
+    "est_monthly_krw": 6258700,
+    "est_annual_krw": 75104405,
     "ceiling_hit": true,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음 (상한 근접 → 과소 추정 확실)",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "HL만도": {
@@ -853,7 +839,7 @@
       "평균근속_년": 6.7
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "HL홀딩스": {
@@ -895,7 +881,7 @@
       "평균근속_년": 5.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "HD현대중공업": {
@@ -965,7 +951,7 @@
       "평균근속_년": 3.1
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "HD현대중공업새마을금고",
@@ -1007,7 +993,7 @@
       "평균근속_년": 4.3
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "HD현대마린솔루션": {
@@ -1035,7 +1021,7 @@
       "평균근속_년": 5.2
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "HD현대오일뱅크": {
@@ -1063,7 +1049,7 @@
       "평균근속_년": 9.9
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "메인테크플랜트주식회사/일용/HD현대오일뱅크 대산 LBO Gr.3 Project 시공 플랜트",
@@ -1105,7 +1091,7 @@
       "평균근속_년": 4.5
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "（주）환승이엔지/일용/HD현대일렉트릭울산초고압변압기공장증설공사-소방공사",
@@ -1147,22 +1133,22 @@
       "평균근속_년": 6.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "한화오션(주)",
-    "seq": "2510640",
+    "seq": "4870413",
     "addr": "경상남도 거제시 거제대로",
-    "members": 10330,
-    "notice_amt": 5696990180,
-    "dataCrtYm": "202602",
+    "members": 10318,
+    "notice_amt": 5995351900,
+    "dataCrtYm": "202607",
     "candidates": 300,
     "match": "정확",
-    "est_monthly_krw": 5805258,
-    "est_annual_krw": 69663098,
-    "ceiling_hit": false,
-    "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "est_monthly_krw": 6116395,
+    "est_annual_krw": 73396744,
+    "ceiling_hit": true,
+    "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음 (상한 근접 → 과소 추정 확실)",
+    "fetched": "2026-11-29"
    }
   },
   "코스맥스비티아이": {
@@ -1190,11 +1176,11 @@
       "평균근속_년": 4.96
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "코스맥스비티아이(주)",
-    "seq": "5454925",
+    "seq": "4865424",
     "addr": "경기도 성남시 분당구 판교로",
     "members": 378,
     "notice_amt": 199590240,
@@ -1205,7 +1191,7 @@
     "est_annual_krw": 66696822,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "DB손해보험": {
@@ -1233,22 +1219,22 @@
       "평균근속_년": 0.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "DB손해보험 아이사랑어린이집",
-    "seq": "6722204",
+    "seq": "6720571",
     "addr": "서울특별시 용산구 후암로",
     "members": 12,
-    "notice_amt": 3212080,
-    "dataCrtYm": "202609",
-    "candidates": 123,
+    "notice_amt": 3185960,
+    "dataCrtYm": "202610",
+    "candidates": 115,
     "match": "접두",
-    "est_monthly_krw": 2817614,
-    "est_annual_krw": 33811368,
+    "est_monthly_krw": 2794701,
+    "est_annual_krw": 33536421,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "한화손해보험": {
@@ -1276,22 +1262,22 @@
       "평균근속_년": 13.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "한화손해보험주식회사",
-    "seq": "2370531",
+    "seq": "2957398",
     "addr": "서울특별시 영등포구 여의대로",
-    "members": 3644,
-    "notice_amt": 1798346960,
-    "dataCrtYm": "202602",
+    "members": 3642,
+    "notice_amt": 1793711860,
+    "dataCrtYm": "202604",
     "candidates": 12,
     "match": "정확",
-    "est_monthly_krw": 5194832,
-    "est_annual_krw": 62337984,
+    "est_monthly_krw": 5184288,
+    "est_annual_krw": 62211457,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "한국투자증권": {
@@ -1361,11 +1347,11 @@
       "평균근속_년": 11.5
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "한국투자증권(주)",
-    "seq": "5915209",
+    "seq": "5325708",
     "addr": "서울특별시 영등포구 의사당대로",
     "members": 2850,
     "notice_amt": 1674017620,
@@ -1376,7 +1362,7 @@
     "est_annual_krw": 74194686,
     "ceiling_hit": true,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음 (상한 근접 → 과소 추정 확실)",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "교보증권": {
@@ -1418,11 +1404,11 @@
       "평균근속_년": 12.59
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "교보증권(주)",
-    "seq": "3548723",
+    "seq": "2959222",
     "addr": "서울특별시 영등포구 의사당대로",
     "members": 953,
     "notice_amt": 541840580,
@@ -1433,7 +1419,7 @@
     "est_annual_krw": 71818489,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "신한투자증권": {
@@ -1489,11 +1475,11 @@
       "평균근속_년": 11.91
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "신한투자증권(주)",
-    "seq": "6507577",
+    "seq": "5918076",
     "addr": "서울특별시 영등포구 의사당대로",
     "members": 2588,
     "notice_amt": 1530499500,
@@ -1504,7 +1490,7 @@
     "est_annual_krw": 74701024,
     "ceiling_hit": true,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음 (상한 근접 → 과소 추정 확실)",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "한국자산신탁": {
@@ -1546,22 +1532,22 @@
       "평균근속_년": 9.9
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "한국자산신탁(주)",
-    "seq": "6515246",
+    "seq": "6514157",
     "addr": "서울특별시 강남구 테헤란로",
-    "members": 151,
-    "notice_amt": 88831140,
-    "dataCrtYm": "202609",
+    "members": 153,
+    "notice_amt": 89939400,
+    "dataCrtYm": "202610",
     "candidates": 12,
     "match": "정확",
-    "est_monthly_krw": 6192481,
-    "est_annual_krw": 74309772,
+    "est_monthly_krw": 6187781,
+    "est_annual_krw": 74253374,
     "ceiling_hit": true,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음 (상한 근접 → 과소 추정 확실)",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "이수화학": {
@@ -1603,11 +1589,11 @@
       "평균근속_년": 0.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "(주)이수화학",
-    "seq": "4290124",
+    "seq": "3700623",
     "addr": "서울특별시 서초구 사평대로",
     "members": 304,
     "notice_amt": 166408000,
@@ -1618,7 +1604,7 @@
     "est_annual_krw": 69144598,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "이수페타시스": {
@@ -1646,22 +1632,22 @@
       "평균근속_년": 0.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "(주)이수페타시스",
-    "seq": "6508274",
+    "seq": "6507180",
     "addr": "대구광역시 달성군 논공읍 논공로53길",
-    "members": 1511,
-    "notice_amt": 850326260,
-    "dataCrtYm": "202609",
-    "candidates": 56,
+    "members": 1550,
+    "notice_amt": 862349160,
+    "dataCrtYm": "202610",
+    "candidates": 67,
     "match": "정확",
-    "est_monthly_krw": 5923760,
-    "est_annual_krw": 71085130,
+    "est_monthly_krw": 5856361,
+    "est_annual_krw": 70276332,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "콜마홀딩스": {
@@ -1689,11 +1675,11 @@
       "평균근속_년": 6.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "콜마홀딩스 주식회사",
-    "seq": "6638642",
+    "seq": "6049141",
     "addr": "",
     "members": 120,
     "notice_amt": 65249380,
@@ -1704,7 +1690,7 @@
     "est_annual_krw": 68683557,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "한국콜마": {
@@ -1732,22 +1718,22 @@
       "평균근속_년": 5.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "한국콜마주식회사",
-    "seq": "6695931",
+    "seq": "6693839",
     "addr": "세종특별자치시  전의면 덕고개길",
-    "members": 1527,
-    "notice_amt": 726563220,
-    "dataCrtYm": "202609",
-    "candidates": 33,
+    "members": 1534,
+    "notice_amt": 729902380,
+    "dataCrtYm": "202610",
+    "candidates": 40,
     "match": "정확",
-    "est_monthly_krw": 5008535,
-    "est_annual_krw": 60102427,
+    "est_monthly_krw": 5008593,
+    "est_annual_krw": 60103126,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "E1": {
@@ -1775,22 +1761,22 @@
       "평균근속_년": 0.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "주식회사 E1",
-    "seq": "2371139",
+    "seq": "5327163",
     "addr": "서울특별시 용산구 한강대로",
-    "members": 345,
-    "notice_amt": 197408060,
-    "dataCrtYm": "202602",
-    "candidates": 281,
+    "members": 338,
+    "notice_amt": 201254220,
+    "dataCrtYm": "202608",
+    "candidates": 282,
     "match": "정확",
-    "est_monthly_krw": 6023129,
-    "est_annual_krw": 72277550,
-    "ceiling_hit": false,
-    "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "est_monthly_krw": 6267649,
+    "est_annual_krw": 75211791,
+    "ceiling_hit": true,
+    "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음 (상한 근접 → 과소 추정 확실)",
+    "fetched": "2026-11-29"
    }
   },
   "HS효성": {
@@ -1818,7 +1804,7 @@
       "평균근속_년": 1.2
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "한화호텔앤드리조트": {
@@ -1860,22 +1846,22 @@
       "평균근속_년": 2.6
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "한화호텔앤드리조트(주)",
-    "seq": "6537007",
+    "seq": "6535911",
     "addr": "강원특별자치도 속초시 미시령로2983번길",
-    "members": 289,
-    "notice_amt": 106176880,
-    "dataCrtYm": "202609",
+    "members": 314,
+    "notice_amt": 111283680,
+    "dataCrtYm": "202610",
     "candidates": 176,
     "match": "정확",
-    "est_monthly_krw": 3867305,
-    "est_annual_krw": 46407669,
+    "est_monthly_krw": 3730596,
+    "est_annual_krw": 44767152,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "세아홀딩스": {
@@ -1903,11 +1889,11 @@
       "평균근속_년": 0.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "세아홀딩스(주)",
-    "seq": "5925711",
+    "seq": "5336210",
     "addr": "",
     "members": 57,
     "notice_amt": 32933820,
@@ -1918,7 +1904,7 @@
     "est_annual_krw": 72983534,
     "ceiling_hit": true,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음 (상한 근접 → 과소 추정 확실)",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "슈피겐코리아": {
@@ -1946,11 +1932,11 @@
       "평균근속_년": 4.9
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "주식회사 슈피겐코리아",
-    "seq": "4261493",
+    "seq": "3671992",
     "addr": "서울특별시 강남구 봉은사로",
     "members": 403,
     "notice_amt": 173198500,
@@ -1961,7 +1947,7 @@
     "est_annual_krw": 54287109,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "신세계": {
@@ -1989,22 +1975,22 @@
       "평균근속_년": 13.7
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "주식회사신세계",
-    "seq": "6766357",
+    "seq": "6764480",
     "addr": "경기도 시흥시 하우로122번길",
     "members": 10,
     "notice_amt": 2945120,
-    "dataCrtYm": "202609",
+    "dataCrtYm": "202610",
     "candidates": 300,
     "match": "정확",
     "est_monthly_krw": 3100126,
     "est_annual_krw": 37201515,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "이마트": {
@@ -2032,22 +2018,22 @@
       "평균근속_년": 13.1
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "(주)이마트",
-    "seq": "6674231",
+    "seq": "6672369",
     "addr": "서울특별시 중구 세종대로7길",
-    "members": 21519,
-    "notice_amt": 7833426020,
-    "dataCrtYm": "202609",
+    "members": 21462,
+    "notice_amt": 7806432600,
+    "dataCrtYm": "202610",
     "candidates": 300,
     "match": "정확",
-    "est_monthly_krw": 3831828,
-    "est_annual_krw": 45981941,
+    "est_monthly_krw": 3828765,
+    "est_annual_krw": 45945191,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "신세계푸드": {
@@ -2075,22 +2061,22 @@
       "평균근속_년": 6.8
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "(주)신세계푸드",
-    "seq": "2513924",
+    "seq": "3099504",
     "addr": "서울특별시 성동구 성수일로",
-    "members": 2151,
-    "notice_amt": 870209180,
-    "dataCrtYm": "202602",
+    "members": 2104,
+    "notice_amt": 854758120,
+    "dataCrtYm": "202604",
     "candidates": 16,
     "match": "정확",
-    "est_monthly_krw": 4258529,
-    "est_annual_krw": 51102352,
+    "est_monthly_krw": 4276356,
+    "est_annual_krw": 51316276,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "크래프톤": {
@@ -2118,22 +2104,22 @@
       "평균근속_년": 3.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "(주)크래프톤",
-    "seq": "2445028",
+    "seq": "6577415",
     "addr": "서울특별시 강남구 테헤란로",
-    "members": 1943,
-    "notice_amt": 1071652080,
-    "dataCrtYm": "202602",
-    "candidates": 70,
+    "members": 1914,
+    "notice_amt": 1100052060,
+    "dataCrtYm": "202610",
+    "candidates": 79,
     "match": "정확",
-    "est_monthly_krw": 5805737,
-    "est_annual_krw": 69668851,
+    "est_monthly_krw": 6049893,
+    "est_annual_krw": 72598717,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "이스트소프트": {
@@ -2161,22 +2147,22 @@
       "평균근속_년": 0.0
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "(주)이스트소프트",
-    "seq": "2421366",
+    "seq": "2425153",
     "addr": "서울특별시 서초구 반포대로",
-    "members": 233,
-    "notice_amt": 92131280,
-    "dataCrtYm": "202602",
+    "members": 231,
+    "notice_amt": 90304540,
+    "dataCrtYm": "202603",
     "candidates": 12,
     "match": "정확",
-    "est_monthly_krw": 4162244,
-    "est_annual_krw": 49946932,
+    "est_monthly_krw": 4115039,
+    "est_annual_krw": 49380473,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "카카오모빌리티": {
@@ -2204,113 +2190,113 @@
       "평균근속_년": 3.8
      }
     ],
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    },
    "nps": {
     "wkplNm": "주식회사카카오모빌리티",
-    "seq": "5612204",
+    "seq": "6790695",
     "addr": "경기도 성남시 분당구 판교역로",
-    "members": 905,
-    "notice_amt": 495341960,
-    "dataCrtYm": "202607",
+    "members": 911,
+    "notice_amt": 503607540,
+    "dataCrtYm": "202610",
     "candidates": 13,
     "match": "정확",
-    "est_monthly_krw": 5761465,
-    "est_annual_krw": 69137580,
+    "est_monthly_krw": 5819025,
+    "est_annual_krw": 69828302,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "티웨이항공": {
    "nps": {
     "wkplNm": "(주)티웨이항공",
-    "seq": "2424686",
+    "seq": "1835185",
     "addr": "대구광역시 중구 동덕로",
     "members": 3055,
     "notice_amt": 1254898360,
     "dataCrtYm": "202602",
-    "candidates": 5,
+    "candidates": 4,
     "match": "정확",
     "est_monthly_krw": 4323880,
     "est_annual_krw": 51886571,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "이스타항공": {
    "nps": {
     "wkplNm": "이스타항공주식회사",
-    "seq": "6587178",
+    "seq": "6585596",
     "addr": "전북특별자치도 군산시 옥서면 산동길",
-    "members": 1273,
-    "notice_amt": 482161080,
-    "dataCrtYm": "202609",
+    "members": 1277,
+    "notice_amt": 482966920,
+    "dataCrtYm": "202610",
     "candidates": 12,
     "match": "정확",
-    "est_monthly_krw": 3986944,
-    "est_annual_krw": 47843328,
+    "est_monthly_krw": 3981098,
+    "est_annual_krw": 47773177,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "에어프레미아": {
    "nps": {
     "wkplNm": "에어프레미아주식회사",
-    "seq": "4436917",
+    "seq": "6796090",
     "addr": "서울특별시 강서구 공항대로",
-    "members": 881,
-    "notice_amt": 308730040,
-    "dataCrtYm": "202605",
+    "members": 900,
+    "notice_amt": 328285460,
+    "dataCrtYm": "202610",
     "candidates": 24,
     "match": "정확",
-    "est_monthly_krw": 3688751,
-    "est_annual_krw": 44265015,
+    "est_monthly_krw": 3839596,
+    "est_annual_krw": 46075152,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "아워홈": {
    "nps": {
     "wkplNm": "(주)아워홈",
-    "seq": "6512145",
+    "seq": "6511053",
     "addr": "서울특별시 강서구 마곡중앙10로",
-    "members": 7182,
-    "notice_amt": 2483753180,
-    "dataCrtYm": "202609",
+    "members": 7249,
+    "notice_amt": 2497418940,
+    "dataCrtYm": "202610",
     "candidates": 25,
     "match": "정확",
-    "est_monthly_krw": 3640318,
-    "est_annual_krw": 43683826,
+    "est_monthly_krw": 3626516,
+    "est_annual_krw": 43518201,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "매일경제신문사": {
    "nps": {
     "wkplNm": "(주) 매일경제신문사",
-    "seq": "3546176",
+    "seq": "2956675",
     "addr": "서울특별시 중구 퇴계로",
     "members": 699,
     "notice_amt": 282041360,
     "dataCrtYm": "202604",
-    "candidates": 13,
+    "candidates": 12,
     "match": "정확",
     "est_monthly_krw": 4247291,
     "est_annual_krw": 50967492,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "마이리얼트립": {
    "nps": {
     "wkplNm": "주식회사마이리얼트립",
-    "seq": "3167568",
+    "seq": "2578067",
     "addr": "서울특별시 서초구 강남대로",
     "members": 269,
     "notice_amt": 122757060,
@@ -2321,30 +2307,30 @@
     "est_annual_krw": 57643698,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "샤프에비에이션케이": {
    "nps": {
     "wkplNm": "(주)샤프에비에이션케이",
-    "seq": "3545999",
+    "seq": "6504172",
     "addr": "서울특별시 중구 세종대로22길",
     "members": 1229,
-    "notice_amt": 384632760,
-    "dataCrtYm": "202604",
+    "notice_amt": 414560440,
+    "dataCrtYm": "202610",
     "candidates": 12,
     "match": "정확",
-    "est_monthly_krw": 3294357,
-    "est_annual_krw": 39532295,
+    "est_monthly_krw": 3550686,
+    "est_annual_krw": 42608241,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "퍼시픽에어에이젠시": {
    "nps": {
     "wkplNm": "퍼시픽에어에이젠시(주)",
-    "seq": "5324985",
+    "seq": "4735484",
     "addr": "서울특별시 중구 세종대로4길",
     "members": 43,
     "notice_amt": 18733300,
@@ -2355,47 +2341,47 @@
     "est_annual_krw": 55030501,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "락소홀딩스": {
    "nps": {
     "wkplNm": "락소홀딩스주식회사",
-    "seq": "2375577",
+    "seq": "6509886",
     "addr": "서울특별시 중구 서소문로11길",
-    "members": 25,
-    "notice_amt": 11670720,
-    "dataCrtYm": "202602",
+    "members": 24,
+    "notice_amt": 11029900,
+    "dataCrtYm": "202610",
     "candidates": 12,
     "match": "정확",
-    "est_monthly_krw": 4913987,
-    "est_annual_krw": 58967848,
+    "est_monthly_krw": 4837675,
+    "est_annual_krw": 58052105,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "탐스에어서비스": {
    "nps": {
     "wkplNm": "(주)탐스에어서비스",
-    "seq": "6557065",
+    "seq": "6555939",
     "addr": "서울특별시 중구 을지로",
     "members": 12,
-    "notice_amt": 4369740,
-    "dataCrtYm": "202609",
+    "notice_amt": 4405540,
+    "dataCrtYm": "202610",
     "candidates": 12,
     "match": "정확",
-    "est_monthly_krw": 3833105,
-    "est_annual_krw": 45997263,
+    "est_monthly_krw": 3864508,
+    "est_annual_krw": 46374105,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "세중해운": {
    "nps": {
     "wkplNm": "세중해운(주)",
-    "seq": "3551770",
+    "seq": "2962269",
     "addr": "서울특별시 중구 세종대로18길",
     "members": 132,
     "notice_amt": 47559500,
@@ -2406,47 +2392,47 @@
     "est_annual_krw": 45511483,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "유니코로지스틱스": {
    "nps": {
     "wkplNm": "유니코로지스틱스(주)",
-    "seq": "5337186",
+    "seq": "6520102",
     "addr": "서울특별시 중구 통일로2길",
     "members": 139,
-    "notice_amt": 60450680,
-    "dataCrtYm": "202607",
+    "notice_amt": 59553540,
+    "dataCrtYm": "202610",
     "candidates": 12,
     "match": "정확",
-    "est_monthly_krw": 4577862,
-    "est_annual_krw": 54934355,
+    "est_monthly_krw": 4509923,
+    "est_annual_krw": 54119082,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "헬리코리아": {
    "nps": {
     "wkplNm": "헬리코리아(주)",
-    "seq": "6616669",
+    "seq": "6027168",
     "addr": "대전광역시 대덕구 한밭대로1003번길",
     "members": 66,
     "notice_amt": 26147460,
     "dataCrtYm": "202609",
-    "candidates": 31,
+    "candidates": 32,
     "match": "정확",
     "est_monthly_krw": 4170248,
     "est_annual_krw": 50042985,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "한국미쓰이물산": {
    "nps": {
     "wkplNm": "한국미쓰이물산(주)",
-    "seq": "5372033",
+    "seq": "4782532",
     "addr": "서울특별시 중구 을지로5길",
     "members": 97,
     "notice_amt": 51002560,
@@ -2457,41 +2443,41 @@
     "est_annual_krw": 66416790,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "한영회계법인": {
    "nps": {
     "wkplNm": "한영회계법인",
-    "seq": "2372462",
+    "seq": "2376506",
     "addr": "서울특별시 영등포구 여의공원로",
-    "members": 2311,
-    "notice_amt": 1162418000,
-    "dataCrtYm": "202602",
+    "members": 2304,
+    "notice_amt": 1163545020,
+    "dataCrtYm": "202603",
     "candidates": 12,
     "match": "정확",
-    "est_monthly_krw": 5294668,
-    "est_annual_krw": 63536022,
+    "est_monthly_krw": 5315903,
+    "est_annual_krw": 63790845,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   },
   "삼일회계법인": {
    "nps": {
     "wkplNm": "삼일회계법인",
-    "seq": "2372296",
+    "seq": "2376333",
     "addr": "서울특별시 용산구 한강대로",
-    "members": 4380,
-    "notice_amt": 2341930240,
-    "dataCrtYm": "202602",
+    "members": 4310,
+    "notice_amt": 2316093380,
+    "dataCrtYm": "202603",
     "candidates": 12,
     "match": "정확",
-    "est_monthly_krw": 5628287,
-    "est_annual_krw": 67539444,
+    "est_monthly_krw": 5656596,
+    "est_annual_krw": 67879156,
     "ceiling_hit": false,
     "note": "국민연금 고지액 기준 추정. 기준소득월액 상한 때문에 실제보다 낮을 수 있음",
-    "fetched": "2026-11-22"
+    "fetched": "2026-11-29"
    }
   }
  }
