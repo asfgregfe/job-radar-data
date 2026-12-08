@@ -1,6 +1,6 @@
-# 채용 레이더 원천 데이터 요약 — 2026-12-07
+# 채용 레이더 원천 데이터 요약 — 2026-12-08
 
-사람인 API: 활성 0건, 오늘 신규 0건. ATS API: 전체 29건, 신규 1건. 기업 데이터 60개사.
+사람인 API: 활성 0건, 오늘 신규 0건. ATS API: 전체 30건, 신규 1건. 기업 데이터 60개사.
 
 ## 1. 사람인 오늘 신규 (마감 임박순) — 원문은 url을 열어 확인할 것
 
@@ -14,8 +14,8 @@
 
 ## 3. ATS(Greenhouse/Lever) 신규
 
-- AlphaSights | Summer Associate, Client Service, Japanese Speaker, 2027 | Tokyo | https://www.alphasights.com/careers/open-roles?gh_jid=7779679
-  - 요약(원문 앞부분): p strong Program Dates: June 14 to August 6, 2027 (8 weeks) nbsp; /strong /p p span style= text-decoration: underline; This is a 2027 summer internship program for students graduating in 2028. /span /p p nbsp; /p p Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you seek to have immediate personal impact? If so, our Summer 
+- AlphaSights | Associate, Client Service, Vietnamese Speaker, 2027 | Hong Kong  | https://www.alphasights.com/careers/open-roles?gh_jid=8027975
+  - 요약(원문 앞부분): p Looking to start your career in a fast-paced commercial role? Seeking to have immediate personal impact with a clear career path ahead of you? If so, our Associate Program is the right choice for you. /p p nbsp; /p p strong About AlphaSights /strong /p p We bring together some of the most ambitious people from around the globe to work with the leading investment funds, strategy consultancies and
 
 ## 4. 기업 데이터 (DART 직원현황 / 국민연금 추정)
 
@@ -84,10 +84,10 @@
 
 ## 5. 수집 로그
 
-- [greenhouse:alphasights] 전체 66건, 지역·직급 필터 후 17건
+- [greenhouse:alphasights] 전체 67건, 지역·직급 필터 후 18건
 - [greenhouse:klook] 결과 없음 또는 오류: {'_error': 'HTTP 404: {"status":404,"error":"Job not found"}'}
 - [greenhouse:appier] 전체 57건, 지역·직급 필터 후 6건
-- [greenhouse:asteralabs] 전체 183건, 지역·직급 필터 후 1건
+- [greenhouse:asteralabs] 전체 181건, 지역·직급 필터 후 1건
 - [greenhouse:krafton] 전체 69건, 지역·직급 필터 후 5건
 - [lever:cake] 오류: {'_error': 'HTTP 404: {"ok":false,"error":"Document not found"}'}
 - [lever:bain] 오류: {'_error': 'HTTP 404: {"ok":false,"error":"Document not found"}'}
