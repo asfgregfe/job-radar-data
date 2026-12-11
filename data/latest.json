@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "saramin_new": [],
  "saramin_active_count": 0,
- "ats_new": [],
+ "ats_new": [
+  {
+   "id": "gh:appier:8475752",
+   "ats": "greenhouse",
+   "company": "Appier",
+   "title": "IT Specialist Intern, Seoul",
+   "location": "Seoul, South Korea",
+   "url": "https://job-boards.greenhouse.io/appier/jobs/8475752",
+   "updated": "2026-12-10",
+   "content": "p strong About Appier /strong /p p Appier (TSE: 4180) is an AI-native Agentic AI as a Service (AaaS) company that empowers businesses to create value through cutting-edge AdTech and MarTech solutions. Founded in 2012 with the vision of “Making AI Easy by Making Software Intelligent,” Appier helps businesses turn AI into ROI through its Ad Cloud, Personalization Cloud, and Data Cloud—each powered by Agentic AI that enables autonomous, adaptive, and real-time decision-making. Today, Appier operates 17 offices across APAC, the US, and EMEA, and is listed on the Tokyo Stock Exchange. Learn more at www.appier.com. /p p nbsp; /p p style= line-height: 1.5; strong About the role /strong /p p style= line-height: 1.5; We are seeking an IT Specialist Intern to support the IT team s daily operations, including user support, device setup, asset management and vendor coordination. /p p style= padding-left: 40px; strong Internship Duration /strong : 6 months (negotiable) /p p style= padding-left: 40px; strong Start Date: nbsp; /strong Within Q1 2027 /p p style= padding-left: 40px; strong Work hours and days: nbsp; /strong 5 days/week, 5 hours/day (25 hours/week) /p p style= padding-left: 40px; strong Hourly Rate: /strong 12,500 KRW/hour (주휴수당 별도) /p p style= padding-left: 40px; Both graduates and current undergraduate students alike are welcome to apply. We look forward to hearing from talented individuals willing to learn. /p p nbsp; /p p strong Responsibilities /strong /p p nbsp; /p ul li strong Vendor communication: /strong Act as a point of contact for ISPs, network equipment vendors and system integrators. Communicate requirements, follow up on requests, and report and track issues until they re resolved. /li li strong New hire setup and equipment returns: /strong Prepare computers for new employees, including software installation, account and system configuration, and device resets. Process equipment returns from departing employees and device replacements. /li li strong IT asset management: /strong Maintain accurate records of IT equipment and software licenses, including assignment, location and condition. /li li strong Meeting and event support: /strong Set up and test conference call equipment for meetings and events, and provide on-site support during use. /li li strong IT helpdesk support: /strong Respond to helpdesk requests and help users troubleshoot computers, peripherals, network access and other IT devices. Escalate issues to the right person or vendor when needed. /li /ul p br br strong About you /strong /p ul li Fluent in Korean and English. Mandarin fluency is a plus /li li Basic knowledge of IT operations /li li Familiarity with Windows and macOS, and basic networking concepts /li /ul p nbsp; /p p #LI-JP1 nbsp; /p",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "is_new": true
+  }
+ ],
  "companies": {
   "대한항공": {
    "dart": {
