@@ -1,6 +1,6 @@
-# 채용 레이더 원천 데이터 요약 — 2026-12-16
+# 채용 레이더 원천 데이터 요약 — 2026-12-17
 
-사람인 API: 활성 0건, 오늘 신규 0건. ATS API: 전체 35건, 신규 4건. 기업 데이터 60개사.
+사람인 API: 활성 0건, 오늘 신규 0건. ATS API: 전체 35건, 신규 0건. 기업 데이터 60개사.
 
 ## 1. 사람인 오늘 신규 (마감 임박순) — 원문은 url을 열어 확인할 것
 
@@ -14,14 +14,6 @@
 
 ## 3. ATS(Greenhouse/Lever) 신규
 
-- AlphaSights | Associate, Client Service, Japanese Speaker, 2027 (April) | Tokyo | https://www.alphasights.com/careers/open-roles?gh_jid=7179644
-  - 요약(원문 앞부분): p 入社月： 2027年1月、4月、7月、9月 /p p Onboarding Months: January, April, July, September 2027 /p p *English follows Japanese br nbsp; /p p ペースの早い環境で、営業的な業務からキャリアをスタートさせたい。 /p p 明確なキャリアパスを見据えながら、入社直後から、収益にインパクトを与えたい。 /p p アソシエイトプラグラムは、そのような方向けのポジションです。 /p p strong nbsp; /strong /p p strong AlphaSightsについて /strong /p p AlphaSightsは、意欲的な人材を世界中から採用し、一流の投資ファンド、戦略コンサルティング会社、フォーチュン500企業に向けたビジネスを展開しています。私たちは、クライアン
-- AlphaSights | Associate, Client Service, Japanese Speaker, 2028 (April) | Tokyo | https://www.alphasights.com/careers/open-roles?gh_jid=8095932
-  - 요약(원문 앞부분): p 入社月： 2028年1月、4月、7月、9月 /p p Onboarding Months: January, April, July, September 2028 /p p *English follows Japanese br nbsp; /p p ペースの早い環境で、営業的な業務からキャリアをスタートさせたい。 /p p 明確なキャリアパスを見据えながら、入社直後から、収益にインパクトを与えたい。 /p p アソシエイトプラグラムは、そのような方向けのポジションです。 /p p strong nbsp; /strong /p p strong AlphaSightsについて /strong /p p AlphaSightsは、意欲的な人材を世界中から採用し、一流の投資ファンド、戦略コンサルティング会社、フォーチュン500企業に向けたビジネスを展開しています。私たちは、クライアン
-- Appier | Creative Content Intern | Taipei, Taiwan | https://job-boards.greenhouse.io/appier/jobs/8491017
-  - 요약(원문 앞부분): h2 【About the Role】 /h2 p You will work closely with the BD team and the Growth Team to support the production of video and visual assets for digital advertising and marketing content. You will take part in the full creative workflow, from idea to launch, and learn to use AI tools to produce creative work more efficiently. /p h2 【Responsibilities】 /h2 ul li Work with the BD team and the Growth Tea
-- Appier | Sales Assistant Intern, Enterprise Solution | Taipei, Taiwan | https://job-boards.greenhouse.io/appier/jobs/6612688
-  - 요약(원문 앞부분): p strong About Appier br /strong Appier (TSE: 4180) is an AI-native Agentic AI as a Service (AaaS) company that empowers businesses to create value through cutting-edge AdTech and MarTech solutions. Founded in 2012 with the vision of “Making AI Easy by Making Software Intelligent,” Appier helps businesses turn AI into ROI through its Ad Cloud, Personalization Cloud, and Data Cloud—each powered by 
 
 ## 4. 기업 데이터 (DART 직원현황 / 국민연금 추정)
 
@@ -90,10 +82,10 @@
 
 ## 5. 수집 로그
 
-- [greenhouse:alphasights] 전체 67건, 지역·직급 필터 후 20건
+- [greenhouse:alphasights] 전체 68건, 지역·직급 필터 후 20건
 - [greenhouse:klook] 결과 없음 또는 오류: {'_error': 'HTTP 404: {"status":404,"error":"Job not found"}'}
 - [greenhouse:appier] 전체 58건, 지역·직급 필터 후 9건
-- [greenhouse:asteralabs] 전체 184건, 지역·직급 필터 후 1건
+- [greenhouse:asteralabs] 전체 187건, 지역·직급 필터 후 1건
 - [greenhouse:krafton] 전체 67건, 지역·직급 필터 후 5건
 - [lever:cake] 오류: {'_error': 'HTTP 404: {"ok":false,"error":"Document not found"}'}
 - [lever:bain] 오류: {'_error': 'HTTP 404: {"ok":false,"error":"Document not found"}'}
