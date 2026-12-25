@@ -1,4 +1,4 @@
-# 채용 레이더 원천 데이터 요약 — 2026-12-24
+# 채용 레이더 원천 데이터 요약 — 2026-12-25
 
 사람인 API: 활성 0건, 오늘 신규 0건. ATS API: 전체 33건, 신규 0건. 기업 데이터 60개사.
 
@@ -84,8 +84,8 @@
 
 - [greenhouse:alphasights] 전체 65건, 지역·직급 필터 후 18건
 - [greenhouse:klook] 결과 없음 또는 오류: {'_error': 'HTTP 404: {"status":404,"error":"Job not found"}'}
-- [greenhouse:appier] 전체 55건, 지역·직급 필터 후 9건
-- [greenhouse:asteralabs] 전체 183건, 지역·직급 필터 후 1건
+- [greenhouse:appier] 전체 53건, 지역·직급 필터 후 9건
+- [greenhouse:asteralabs] 전체 181건, 지역·직급 필터 후 1건
 - [greenhouse:krafton] 전체 59건, 지역·직급 필터 후 5건
 - [lever:cake] 오류: {'_error': 'HTTP 404: {"ok":false,"error":"Document not found"}'}
 - [lever:bain] 오류: {'_error': 'HTTP 404: {"ok":false,"error":"Document not found"}'}
