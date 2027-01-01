@@ -1,6 +1,6 @@
-# 채용 레이더 원천 데이터 요약 — 2026-12-31
+# 채용 레이더 원천 데이터 요약 — 2027-01-01
 
-사람인 API: 활성 0건, 오늘 신규 0건. ATS API: 전체 29건, 신규 3건. 기업 데이터 60개사.
+사람인 API: 활성 0건, 오늘 신규 0건. ATS API: 전체 29건, 신규 0건. 기업 데이터 60개사.
 
 ## 1. 사람인 오늘 신규 (마감 임박순) — 원문은 url을 열어 확인할 것
 
@@ -14,12 +14,6 @@
 
 ## 3. ATS(Greenhouse/Lever) 신규
 
-- Astera Labs | Analog/Mixed Signal Design Engineer (Intern) | Singapore, Singapore | https://job-boards.greenhouse.io/asteralabs/jobs/4767404005
-  - 요약(원문 앞부분): div class= content-intro p span data-teams= true Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI. Astera Labs’ Intelligent Connectivity Platform integrates CXL®, Ethernet, NVLink, PCIe®, and UALink™ sem
-- Astera Labs | Layout Engineer Intern | Singapore, Singapore | https://job-boards.greenhouse.io/asteralabs/jobs/4767403005
-  - 요약(원문 앞부분): div class= content-intro p span data-teams= true Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI. Astera Labs’ Intelligent Connectivity Platform integrates CXL®, Ethernet, NVLink, PCIe®, and UALink™ sem
-- Astera Labs | Physical Design AMS Engineer (Intern) | Singapore, Singapore | https://job-boards.greenhouse.io/asteralabs/jobs/4767405005
-  - 요약(원문 앞부분): div class= content-intro p span data-teams= true Astera Labs (NASDAQ: ALAB) provides rack-scale AI infrastructure through purpose-built connectivity solutions. By collaborating with hyperscalers and ecosystem partners, Astera Labs enables organizations to unlock the full potential of modern AI. Astera Labs’ Intelligent Connectivity Platform integrates CXL®, Ethernet, NVLink, PCIe®, and UALink™ sem
 
 ## 4. 기업 데이터 (DART 직원현황 / 국민연금 추정)
 
@@ -90,8 +84,8 @@
 
 - [greenhouse:alphasights] 전체 65건, 지역·직급 필터 후 18건
 - [greenhouse:klook] 결과 없음 또는 오류: {'_error': 'HTTP 404: {"status":404,"error":"Job not found"}'}
-- [greenhouse:appier] 전체 51건, 지역·직급 필터 후 7건
-- [greenhouse:asteralabs] 전체 177건, 지역·직급 필터 후 4건
+- [greenhouse:appier] 전체 53건, 지역·직급 필터 후 7건
+- [greenhouse:asteralabs] 전체 175건, 지역·직급 필터 후 4건
 - [greenhouse:krafton] 전체 2건, 지역·직급 필터 후 0건
 - [lever:cake] 오류: {'_error': 'HTTP 404: {"ok":false,"error":"Document not found"}'}
 - [lever:bain] 오류: {'_error': 'HTTP 404: {"ok":false,"error":"Document not found"}'}
